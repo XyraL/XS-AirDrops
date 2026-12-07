@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.1] — 2026-12-07
+
+- Police alerts work even if your dispatch starts later
+
+Replace everything except your config.lua. No SQL to run.
+
 ## [2.0.0] — 2026-11-23
 
 The admin panel is now a full builder. `/airdrops` opens it.

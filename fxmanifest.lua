@@ -5,7 +5,7 @@ lua54 'yes'
 name 'XS-AirDrops'
 author 'XyraL'
 description 'Contested supply drops: announced, flown in, cracked open and fought over. Built in game. Standalone for QBox/QBCore.'
-version '2.0.0'
+version '2.0.1'
 
 dependencies {
     'ox_lib',
